@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0F1A,50:1E1B4B,100:FF5733&height=210&section=header&text=CrabOS%20v1.0&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=Zero-Dependency%20Pure-Rust%20x86_64%20Bare-Metal%20Operating%20System&descAlignY=58&descSize=16" width="100%" alt="CrabOS v1.0 Banner"/>
+<img src="docs/banner.svg" width="100%" alt="CrabOS v1.0 Banner"/>
 
 <p>
   <strong>A 210 KB `#![no_std]` Rust x86_64 kernel with persistent FAT32 storage, Ring 3 ELF64 isolation, Intel e1000 networking, CMOS RTC, and an iOS-inspired 1024&times;768&times;32 Glassmorphism Desktop UI.</strong>
@@ -196,6 +196,6 @@ CrabOS/
   <a href="https://portfolio-vrishinrams-projects.vercel.app"><img src="https://img.shields.io/badge/Portfolio-00D4AA?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Portfolio"/></a>
 </p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B0F1A,50:1E1B4B,100:FF5733&height=90&section=footer" width="100%" alt="Footer Wave"/>
+<img src="docs/footer.svg" width="100%" alt="Footer Wave"/>
 
 </div>

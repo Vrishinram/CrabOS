@@ -1,0 +1,14 @@
+# Build outputs & generated disk/ISO/binary artifacts
+/target/
+/build/
+*.o
+*.elf
+*.iso
+*.img
+*.vdi
+*.bin
+*.log
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
